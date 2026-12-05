@@ -87,7 +87,7 @@ Same data, same initial weights, 1000 epochs, lr 0.01, CPU. Median of 5 full tra
 
 | NumPy (s) | PyTorch (s) | NumPy / PyTorch |
 |---|---|---|
-| **TODO: paste from notebook** | **TODO: paste from notebook** | **TODO** |
+| **0.333** | **0.688** | **0.48x** |
 
 > The notebook's timing cell prints a ready-made table row. Paste it here, then delete this note.
 
